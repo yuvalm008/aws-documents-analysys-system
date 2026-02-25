@@ -287,7 +287,6 @@ public class Manager {
         }
     }
 
-
     public static void main(String[] args) {
         System.out.println("[Manager] Starting...");
         Manager manager = new Manager(args[0]);
