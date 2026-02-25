@@ -1,0 +1,6 @@
+POS	https://www.gutenberg.org/files/1/1-0.txt
+CONSTITUENCY	https://www.gutenberg.org/files/2/2-0.txt
+DEPENDENCY	https://www.gutenberg.org/files/3/3-0.txt
+POS	https://www.gutenberg.org/files/4/4-0.txt
+CONSTITUENCY	https://www.gutenberg.org/files/5/5-0.txt
+DEPENDENCY	https://www.gutenberg.org/files/6/6-0.txt
